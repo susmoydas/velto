@@ -1,5 +1,7 @@
 // Make the static export portable: relative paths and no "_"-prefixed files.
+// Vercel serves the native Next export, so keep _next intact there.
 import fs from 'fs'; import path from 'path';
+if (process.env.VERCEL) process.exit(0);
 const out = 'out'; fs.renameSync(path.join(out, '_next'), path.join(out, 'assets'));
 const walk = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
 for (const f of walk(out)) {
