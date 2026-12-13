@@ -1,5 +1,8 @@
 # velto — Creative studio website (Next.js)
 
+Live: https://velto-theta-three.vercel.app
+Repo: https://github.com/susmoydas/velto
+
 ## Run it
 1. Install Node.js 20 or newer (https://nodejs.org).
 2. Open a terminal in this folder and run:
@@ -11,6 +14,12 @@
    npm run build
 The finished website is created in the `out/` folder. Upload the contents of `out/` to any host (Netlify, Vercel, cPanel...).
 To preview the built site: `npm run start` → http://localhost:3000
+
+## Deploy
+- Vercel: run `vercel --prod` from this folder. On Vercel the build keeps
+  absolute `/_next/` paths; every other host gets portable relative paths.
+- GitHub: `git push` updates https://github.com/susmoydas/velto.
+  Connect the repo once in Vercel → Project → Settings → Git for auto-deploys.
 
 ## Where things are
 - app/            layout, global styles (globals.css), fonts
