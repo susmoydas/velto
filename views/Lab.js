@@ -5,7 +5,7 @@ import { sound } from '../components/sound';
 import Twist from '../components/Twist';
 import Icon from '../components/Icon';
 // A row of large paper cards; the one you hover twists over to its second image.
-const BACKS = ['1565193566173', '1587017539504', '1505740420928', '1590422749897', '1523275335684', '1602143407151'].map(i => `img/p-${i}.jpg`);
+const BACKS = ['1719294082942-68cb3d9e31b7', '1559032195-42b455e61dfe', '1610792709724-7c2568d6180d', '1596433904500-97b901c5d274', '1619422306166-ac08c06b02e3', '1621341104239-d11fd41673ec'].map(i => `img/p-${i}.jpg`);
 const ITEMS = lab.map((l, k) => ({ ...l, srcs: [l.image, BACKS[k % BACKS.length]] }));
 export default function Lab() {
   const [hov, setHov] = useState(-1); const t = useRef(null);

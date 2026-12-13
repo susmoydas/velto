@@ -4,9 +4,9 @@ import { clients } from '../components/data';
 import { sound } from '../components/sound';
 import Twist from '../components/Twist';
 const PRINCIPLES = [
-  ['静', 'Quiet', 'We remove until only what matters is left. Calm layouts, soft motion, nothing that shouts.', ['img/p-1590422749897.jpg', 'img/p-1578749556568.jpg']],
-  ['長', 'Lasting', 'Brands should age like good ceramics. We design systems that still feel right in ten years.', ['img/p-1565193566173.jpg', 'img/p-1610701596007.jpg']],
-  ['美', 'Beautiful', 'Craft is in the details — the weight of a line, the timing of a fade, the paper a box is made of.', ['img/p-1517705008128.jpg', 'img/p-1503602642458.jpg']],
+  ['静', 'Quiet', 'We remove until only what matters is left. Calm layouts, soft motion, nothing that shouts.', ['img/p-1766848482243-4379ac576b1d.jpg', 'img/p-1632601809698-5d3d51991ebd.jpg']],
+  ['長', 'Lasting', 'Brands should age like good ceramics. We design systems that still feel right in ten years.', ['img/p-1631125916276-69bcd14e3980.jpg', 'img/p-1711357193682-0637d9478e08.jpg']],
+  ['美', 'Beautiful', 'Craft is in the details — the weight of a line, the timing of a fade, the paper a box is made of.', ['img/p-1639146345978-a04a1b5141f0.jpg', 'img/p-1599070782121-5b0c8d831d15.jpg']],
 ];
 // Three large cards; the one you hover twists over to its second image.
 function Principles() {

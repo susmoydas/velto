@@ -6,21 +6,21 @@ export const studio = {
   email: 'studio@velto.jp', phone: '+81 75 000 0000', address: '2-14 Gion, Higashiyama, Kyoto',
 };
 const base = [
-  ['kaze-tea', 'Kaze Tea House', 'Food & Drink', 'Branding', 'Identity, Packaging, Website', 2026, ['1590422749897', '1578749556568', '1559056199', '1602874801007', '1565193566173'],
+  ['kaze-tea', 'Kaze Tea House', 'Food & Drink', 'Branding', 'Identity, Packaging, Website', 2026, ['1631191768010-4f63af7c5a0c', '1666445759502-85124c28524e', '1675487296580-309b28300a16', '1641548059198-60db86e48ef0', '1532136868905-8094ef8ef5f2'],
     'A 90-year-old tea house in Uji wanted to welcome a younger crowd without losing its quiet soul. We drew a brush-stroke mark from the family crest, designed washi-paper packaging and built an online shop that moves as slowly as a pour.'],
-  ['atelier-noa', 'Atelier Noa', 'Accessories', 'Campaign', 'Art Direction, Photography, Website', 2026, ['1523275335684', '1491553895911', '1592921870789', '1600185365926', '1546868871'],
+  ['atelier-noa', 'Atelier Noa', 'Accessories', 'Campaign', 'Art Direction, Photography, Website', 2026, ['1606522754091-a3bbf9ad4cb3', '1621341103818-01dada8c6ef8', '1783427298991-38bdd6245772', '1712296670898-7a86cb09b69b', '1645521112600-f71c22478ebb'],
     'For Noa’s SS26 accessories line we art-directed a still-life campaign around light and shadow, then turned it into a scroll-driven lookbook where every product casts its own shadow.'],
-  ['kumo-fragrance', 'KUMO Fragrance', 'Beauty', 'Branding', 'Identity, Bottle Design, Website', 2026, ['1587017539504', '1594035910387', '1608528577891', '1585386959984', '1602874801007'],
+  ['kumo-fragrance', 'KUMO Fragrance', 'Beauty', 'Branding', 'Identity, Bottle Design, Website', 2026, ['1705899853374-d91c048b81d2', '1705899844877-81bb0a0665c1', '1594125311687-3b1b3eafa9f4', '1760920250029-36af9369a0bb', '1571206508927-2ef3026ada5d'],
     'Three scents inspired by Kyoto weather — morning mist, summer rain, winter cedar. A cloud-soft identity, weighted glass bottles and a site you can almost smell.'],
-  ['ame-skincare', 'Ame Skincare', 'Beauty', 'Packaging', 'Naming, Identity, Packaging', 2025, ['1571781926291', '1631729371254', '1625772452859', '1601049541289', '1620916566398'],
+  ['ame-skincare', 'Ame Skincare', 'Beauty', 'Packaging', 'Naming, Identity, Packaging', 2025, ['1633171036157-78d53387fdc0', '1664216294580-079bc527ae49', '1714041691623-35d1b8c5e28b', '1706419972358-028e2c713133', '1572853566597-b83cde546912'],
     'Ame means rain. We named the brand, built a system of soft gradients inspired by wet stone, and designed refillable bottles that are as pleasant to keep as to use.'],
-  ['mori-living', 'Mori Living', 'Furniture', 'E-Commerce', 'Design, Development, 3D', 2025, ['1517705008128', '1503602642458', '1580480055273', '1532372320572', '1610701596007'],
+  ['mori-living', 'Mori Living', 'Furniture', 'E-Commerce', 'Design, Development, 3D', 2025, ['1597072689227-8882273e8f6a', '1650476524564-f94dc9669067', '1699588772787-1eed3b726e0a', '1774294067819-91abcd349372', '1512972972907-6d71529c5e92'],
     'A furniture maker from Hida. We photographed each piece against plain paper and built a store with 3D previews, so customers see the grain before they buy.'],
-  ['tsuki-ceramics', 'Tsuki Ceramics', 'Craft', 'Website', 'Photography, Design, Development', 2025, ['1565193566173', '1610701596007', '1604147706283', '1578749556568', '1590422749897'],
+  ['tsuki-ceramics', 'Tsuki Ceramics', 'Craft', 'Website', 'Photography, Design, Development', 2025, ['1631125915902-d8abe9225ff2', '1594761077405-876e6bf97b50', '1607627771342-497a82615fda', '1706511092839-a184c0acc499', '1510035618584-c442b241abe7'],
     'A two-person pottery studio. A quiet portfolio and small shop where each bowl gets its own page, story and glaze notes — released in monthly “moons”.'],
-  ['hoshi-records', 'HOSHI Records', 'Music', 'Campaign', 'Motion, Interactive, Website', 2024, ['1609081219090', '1583394838336', '1505740420928', '1572569511254', '1526170375885'],
+  ['hoshi-records', 'HOSHI Records', 'Music', 'Campaign', 'Motion, Interactive, Website', 2024, ['1492560704044-e15259ca1c61', '1602848596718-45693ff58c78', '1492284163710-4eef97892705', '1458560871784-56d23406c091', '1602848597239-b63398805e3f'],
     'An independent label for Tokyo night music. A motion identity, an audio-reactive website and a visual system that changes with every release.'],
-  ['shizuku-bottles', 'Shizuku Bottles', 'Lifestyle', 'Product', 'Product Design, Identity, Website', 2024, ['1602143407151', '1556229010', '1608571423902', '1631729371254', '1559056199'],
+  ['shizuku-bottles', 'Shizuku Bottles', 'Lifestyle', 'Product', 'Product Design, Identity, Website', 2024, ['1609064672630-cd07b0c03909', '1591704951890-0862b2e98acb', '1687472238512-ccbfd3fa9238', '1605714312496-01e90cb509cc', '1523263889714-d345f8119047'],
     'Shizuku means droplet. Reusable bottles in muted mineral colours, with a launch site where each colour pours into the next.'],
 ];
 export const works = base.map(([slug, title, industry, category, scope, year, ids, desc], i) => ({
@@ -45,6 +45,6 @@ export const team = [
 ];
 export const clients = ['Kaze Tea House', 'Atelier Noa', 'KUMO Fragrance', 'Ame Skincare', 'Mori Living', 'Tsuki Ceramics', 'HOSHI Records', 'Shizuku Bottles'];
 export const lab = [
-  ['01', 'White Vessel', 'Still life, WebGL — 2026', '1612196808214'], ['02', 'Silk', 'Cloth simulation — 2026', '1619043518800'], ['03', 'Candle Light', 'Light study — 2026', '1603006905003'],
-  ['04', 'Table', 'Ceramics, 3D — 2025', '1610701596061'], ['05', 'Seat', 'Form study — 2025', '1598300042247'], ['06', 'Corner', 'Interior, Motion — 2025', '1586023492125'],
+  ['01', 'White Vessel', 'Still life, WebGL — 2026', '1667312939934-60fc3bfa4ec0'], ['02', 'Silk', 'Cloth simulation — 2026', '1634665810235-011d663754e7'], ['03', 'Soft Light', 'Light study — 2026', '1637841099236-a9f2d821aaa3'],
+  ['04', 'Table', 'Ceramics, 3D — 2025', '1638303322580-5e6aacd59c0d'], ['05', 'Seat', 'Form study — 2025', '1722419783796-79959484aff9'], ['06', 'Corner', 'Interior, Motion — 2025', '1578500467296-441a11d5d55a'],
 ].map(([n, title, tags, u]) => ({ n, title, tags, image: `img/p-${u}.jpg` }));
