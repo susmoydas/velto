@@ -13,7 +13,7 @@ export default function Cursor() {
     loop(); return () => { cancelAnimationFrame(raf); removeEventListener('pointermove', mv); removeEventListener('pointerdown', d); removeEventListener('pointerup', u); };
   }, []);
   return <>
-    <div ref={ring} className={'c-ring' + (label ? ' is-label' : '') + (link ? ' is-link' : '') + (down ? ' is-down' : '')}><span>{label}</span></div>
-    <div ref={dot} className={'c-dot' + (label ? ' is-hide' : '')} />
+    <div ref={ring} aria-hidden className={'c-ring' + (label ? ' is-label' : '') + (link ? ' is-link' : '') + (down ? ' is-down' : '')}><span>{label}</span></div>
+    <div ref={dot} aria-hidden className={'c-dot' + (label ? ' is-hide' : '')} />
   </>;
 }

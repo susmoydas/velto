@@ -12,6 +12,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;background:none;border:
 img{display:block;max-width:100%}
 @media (pointer:fine){*{cursor:none!important}}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .lbl{color:var(--mut);font-size:.9em}.n{color:var(--mut);font-variant-numeric:tabular-nums}
 .flip{transform:rotate(-90deg) scaleX(-1)}
 /* chrome */
@@ -22,12 +23,14 @@ img{display:block;max-width:100%}
 .tag{font-size:.85em;color:var(--mut)}
 .hd__nav{display:flex;gap:clamp(16px,1.8vw,30px);font-size:1.12em}
 .hd__nav a{position:relative;transition:color .3s}
+.hd__nav a::before{content:'';position:absolute;inset:-6px -4px}
 .hd__nav a::after{content:'';position:absolute;left:0;bottom:-3px;height:1.5px;width:100%;background:var(--mr);transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.7,0,.2,1)}
 .hd__nav a:hover::after,.hd__nav a.on::after{transform:scaleX(1);transform-origin:left}.hd__nav a.on{color:var(--mr)}
 .ft{position:fixed;bottom:0;left:0;right:0;z-index:20;display:flex;justify-content:flex-end;align-items:flex-end;padding:var(--pad);font-size:.92em;pointer-events:none}
 .ft>*{pointer-events:auto}.ft__l{display:flex;gap:clamp(14px,2vw,32px);align-items:flex-end}
 .ft a:hover,.ft button:hover{color:var(--acc)}
 .legal{position:relative}.legal i{font-style:normal;margin-left:6px}
+.legal>button{position:relative}.legal>button::before{content:'';position:absolute;inset:-8px -6px}
 .legal__menu{position:absolute;bottom:28px;left:0;display:flex;flex-direction:column;gap:8px;background:var(--bg);padding:14px 16px;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.15);white-space:nowrap;animation:pop .3s var(--ease)}
 .snd{display:flex;align-items:center;gap:8px;color:#fff;mix-blend-mode:difference;font-weight:700}
 .eq{display:inline-flex;gap:2px;align-items:flex-end;height:10px}.eq b{width:2px;height:3px;background:currentColor;border-radius:1px}
@@ -213,7 +216,8 @@ small.jp{font-size:.24em;letter-spacing:.2em;color:var(--acc);vertical-align:top
 /* twist */
 .tw{position:relative;width:100%;height:100%}
 .tw__cv{position:absolute;left:-20%;top:-20%;width:140%;height:140%;pointer-events:none;z-index:1}
-.tw__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.tw__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.tw{border-radius:var(--r)}.tw--gl .tw__ph{opacity:0}
 .hero__media{overflow:visible!important;box-shadow:none!important;background:none}
 .card__img{overflow:visible!important;background:none!important}
 .card:hover .card__img img{transform:none}
@@ -266,3 +270,6 @@ small.jp{font-size:.24em;letter-spacing:.2em;color:var(--acc);vertical-align:top
 .ct2__form{grid-column:2/span 2}
 .ct2__mail{font-size:clamp(24px,2.4vw,40px)!important}
 @media (max-width:1000px){.ct2{grid-template-columns:1fr!important}.ct2__form{grid-column:auto}}
+/* home is one screen: no page scroll (the wheel changes the hero image instead) */
+.main:has(.hero){padding-bottom:0;min-height:0}
+html:has(.hero),body:has(.hero){overflow:hidden;height:100%}

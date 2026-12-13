@@ -7,6 +7,10 @@ export default function Works() {
   const cats = ['All', ...new Set(works.map(w => w.category))];
   const [f, setF] = useState('All'); const [view, setView] = useState('grid'); const [open, setOpen] = useState(false); const [hov, setHov] = useState(null); const [hk, setHk] = useState(null); const [pos, setPos] = useState([0, 0]);
   const list = works.filter(w => f === 'All' || w.category === f);
+  // Keep the floating preview inside the viewport when the cursor is near an edge.
+  const pw = typeof window === 'undefined' ? 320 : Math.min(window.innerWidth * 0.22, 320);
+  const px = typeof window === 'undefined' ? 0 : Math.max(12, Math.min(pos[0] + 24, window.innerWidth - pw - 12));
+  const py = typeof window === 'undefined' ? 0 : Math.max(12, Math.min(pos[1] - 120, window.innerHeight - pw * 1.25 - 12));
   return (
     <section className="works fade" onMouseMove={e => setPos([e.clientX, e.clientY])}>
       <header className="pg-head">
@@ -32,7 +36,7 @@ export default function Works() {
           </li>))}
         </ul>
       )}
-      {view === 'list' && hov && <img className="preview" src={hov.image} alt="" style={{ left: pos[0] + 24, top: pos[1] - 120 }} />}
+      {view === 'list' && hov && <img className="preview" src={hov.image} alt="" style={{ left: px, top: py }} />}
     </section>
   );
 }
