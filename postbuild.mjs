@@ -6,7 +6,7 @@ if (process.env.VERCEL) process.exit(0);
 fs.renameSync(path.join(out, '_next'), path.join(out, 'assets'));
 
 // Files at the top level that belong to the site and must survive the cleanup.
-const keepRoot = new Set(['index.html', '404.html', 'icon.svg', 'favicon.ico', 'apple-icon.png', 'robots.txt', 'sitemap.xml']);
+const keepRoot = new Set(['index.html', '404.html', 'icon.svg', 'favicon.ico', 'apple-icon.png', 'apple-touch-icon.png', 'icon-512.png', 'og.jpg', 'robots.txt', 'sitemap.xml']);
 const keep = f => f.startsWith('out/assets') || f.startsWith('out/img') || f.startsWith('out/fonts')
   || (path.dirname(f) === 'out' && keepRoot.has(path.basename(f)));
 

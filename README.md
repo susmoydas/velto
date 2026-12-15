@@ -23,10 +23,20 @@ To preview the built site: `npm run start` → http://localhost:3000
 
 ## Where things are
 - app/            layout, global styles (globals.css), fonts
-- views/          one file per page: Home, Works, Work (project detail), About, Lab, Contact, Legal
+- views/          one file per page: Home, Works, Work (project detail), About, Services, Pricing (+FAQ),
+                  Journal (+post), Team (studio & careers),
+                  HomeStudio (#home-2), Lab, Contact, Legal, NotFound (404)
 - components/     shared parts: Chrome (header/footer), Twist (paper flip effect), BigLetters, Cursor, sound, data
 - components/data.js   all text content: projects, lab items, studio info — edit here
 - public/img/     all images
 
-Pages use hash links (#works, #about, #lab, #contact, #work-<name>) so the site runs on any host without server setup.
-The contact form is design-only; connect an email service (e.g. Formspree, Resend) before launch.
+Pages use hash links (#works, #services, #pricing, #journal, #post-<name>, #studio, #about, #lab, #contact, #work-<name>) so the site runs on any host without server setup.
+## Contact form
+Create a free form at https://formspree.io, then paste its URL into `studio.formEndpoint` in components/data.js.
+Left empty, the form runs in demo mode (shows the thank-you screen, sends nothing).
+
+## Content
+Projects, services, pricing plans, FAQ, journal posts, team, jobs and testimonials are all in components/data.js.
+
+## Credits
+Font: Satoshi (Fontshare, free licence), Outfit (OFL), Noto Serif JP (OFL). Demo photos: Unsplash — replace with your own.
